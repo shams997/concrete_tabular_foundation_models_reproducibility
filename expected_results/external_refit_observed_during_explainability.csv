@@ -1,0 +1,2 @@
+Model,R2,RMSE_MPa,MAE_MPa,MAPE_percent,Within20_percent,Source_note
+TabPFN,0.9675,2.778,1.593,4.6282,97.0667,Fresh final TabPFN refit logged in explainability stage of development notebook

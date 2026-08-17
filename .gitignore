@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+.env
+venv/
+env/
+.venv/
+
+# Temporary/generated results
+results/**
+!results/.gitkeep
+
+# Python notebook checkpoints
+*.ipynb_checkpoints
+
+# Keep the raw CSV datasets under version control
+# data/raw/*.csv
+
+# Exclude spreadsheet versions of raw data
+data/raw/*.xlsx
+data/raw/*.xls
+
+# Model/checkpoint files
+results/04_explainability/checkpoints/

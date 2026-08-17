@@ -1,0 +1,11 @@
+Item,Expected_value
+D1_raw_rows,2171
+D1_after_IQR,1868
+D1_exact_feature_target_duplicates,29
+D1_feature_only_duplicates,54
+D1_final_rows,1814
+D2_raw_rows,1030
+D2_exact_eight_input_matches_removed,647
+D2_rows_after_exact_input_match_removal,383
+D2_duplicate_consolidation,8
+D2_final_rows,375

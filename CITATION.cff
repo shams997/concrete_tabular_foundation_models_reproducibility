@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and the archived Zenodo release."
+title: "Externally Validated Tabular Foundation Models for Explainable Concrete Compressive Strength Prediction"
+type: software
+authors:
+  - family-names: "Hadi"
+    given-names: "Shams ul"
+    orcid: "https://orcid.org/0009-0001-5884-3479"
+  - family-names: "Huang"
+    given-names: "Linqi"
+version: 0.9.0-prearchive
+license: MIT
+abstract: >-
+  Reproducibility code for audited concrete compressive-strength prediction using
+  ANN, SVR, XGBoost, LightGBM, TabPFN, and TabICL, followed by non-overlapping
+  external validation and explainability using Kernel SHAP, PDP/ICE, and
+  permutation importance.
+keywords:
+  - concrete compressive strength
+  - TabPFN
+  - TabICL
+  - machine learning
+  - external validation
+  - explainable artificial intelligence
