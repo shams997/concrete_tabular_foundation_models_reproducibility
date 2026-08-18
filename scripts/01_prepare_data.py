@@ -28,19 +28,27 @@ from sklearn.linear_model import LinearRegression
 # 1. Configuration
 # ============================================================
 
-D1_PATH = "data/raw/D1_2171.csv"
-D2_PATH = "data/raw/D2_1030.csv"
+from pathlib import Path
 
-OUTPUT_DIR = "results/01_data_preparation"
-os.makedirs(OUTPUT_DIR, exist_ok=True)
+# Repository root directory
+ROOT = Path(__file__).resolve().parents[1]
 
-FIGURE_DIR = os.path.join(OUTPUT_DIR, "Figures")
-TABLE_DIR = os.path.join(OUTPUT_DIR, "Tables")
-DATA_DIR = os.path.join(OUTPUT_DIR, "Clean_Datasets")
+# Input datasets
+D1_PATH = ROOT / "data" / "raw" / "D1_2171.csv"
+D2_PATH = ROOT / "data" / "raw" / "D2_1030.csv"
 
-os.makedirs(FIGURE_DIR, exist_ok=True)
-os.makedirs(TABLE_DIR, exist_ok=True)
-os.makedirs(DATA_DIR, exist_ok=True)
+# Output directories
+OUTPUT_DIR = ROOT / "results" / "01_data_preparation"
+
+FIGURE_DIR = OUTPUT_DIR / "Figures"
+TABLE_DIR = OUTPUT_DIR / "Tables"
+DATA_DIR = OUTPUT_DIR / "Clean_Datasets"
+
+# Create directories
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+FIGURE_DIR.mkdir(parents=True, exist_ok=True)
+TABLE_DIR.mkdir(parents=True, exist_ok=True)
+DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 TARGET = "Strength"
 
