@@ -6,9 +6,16 @@ authors:
   - family-names: "Hadi"
     given-names: "Shams ul"
     orcid: "https://orcid.org/0009-0001-5884-3479"
+
   - family-names: "Huang"
     given-names: "Linqi"
-version: 0.9.0-prearchive
+
+  - family-names: "Jabbar"
+    given-names: "Abdul"
+
+  - family-names: "Rehman"
+    given-names: "Gul"
+version: 1.0.0
 license: MIT
 abstract: >-
   Reproducibility code for audited concrete compressive-strength prediction using
